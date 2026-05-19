@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="ky">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Өндүрүштүк практикалык отчет | "Aer Travel" | Абжапарова Тансулуу</title>
+    <meta name="description" content="ОшМУнун КМИГД кафедрасынын студенти Абжапарова Тансулуунун 'Aer Travel' авиакассасындагы өндүрүштүк практикасы боюнча отчеттук сайты.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@300;400;600;700;800&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Luminous Sky Background with Animated Planes -->
+    <div class="sky-background">
+        <div class="plane-anim plane-1"><i class="fas fa-plane"></i></div>
+        <div class="plane-anim plane-2"><i class="fas fa-plane"></i></div>
+        <div class="plane-anim plane-3"><i class="fas fa-plane"></i></div>
+        <div class="cloud-bg cloud-1"></div>
+        <div class="cloud-bg cloud-2"></div>
+    </div>
+
+    <!-- Cursor Follower (Paper Plane Silhouette) -->
+    <div class="cursor-follower"><i class="fas fa-paper-plane"></i></div>
+    
+    <!-- Header / Navbar -->
+    <header id="navbar">
+        <nav class="container">
+            <div class="logo">
+                <i class="fas fa-plane-departure"></i> <span>AER</span> TRAVEL | ОТЧЕТ
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home" class="active">Башкы бет</a></li>
+                <li><a href="#introduction">Киришүү</a></li>
+                <li><a href="#organization">Мекеме</a></li>
+                <li><a href="#weeks">Табло</a></li>
+                <li><a href="#diary">Күндөлүк</a></li>
+                <li><a href="#conclusion">Корутунду</a></li>
+                <li><a href="#contact">Байланыш</a></li>
+            </ul>
+            <div class="menu-toggle" id="mobile-menu">
+                <i class="fas fa-bars"></i>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="hero-content container">
+                <div class="hero-text">
+                    <div class="airport-badge reveal"><i class="fas fa-passport"></i> ӨНДҮРҮШТҮК ПРАКТИКАЛЫК ОТЧЕТ</div>
+                    <h1 class="reveal delay-1">АБЖАПАРОВА <br><span>ТАНСУЛУУ</span></h1>
+                    <p class="reveal delay-2">
+                        ОшМУнун Математика, физика, техника жана информациялык технологиялар институтунун <strong>КМИГД кафедрасынын</strong> "Колдонмо математика жана информатика" (КМИ(б)-1-24) тайпасынын 2-курсунун студенти. <br><br>
+                        <i class="fas fa-map-marker-alt"></i> <strong>Практика өтөгөн орду:</strong> Ош шаары, А.Масалиева 28, <strong>“Aer Travel”</strong> авиакассасы<br>
+                        <i class="fas fa-user-tie"></i> <strong>Практика жетекчиси:</strong> Жолдошов Т. <br>
+                        <i class="fas fa-calendar-alt"></i> <strong>Мөөнөтү:</strong> 20.04.2026 — 18.05.2026
+                    </p>
+                    <div class="hero-btns reveal delay-3">
+                        <a href="#diary" class="btn btn-primary"><i class="fas fa-plane-takeoff"></i> Күндөлүктү ачуу</a>
+                        <a href="#organization" class="btn btn-outline">Ишмердүүлүк</a>
+                    </div>
+                </div>
+                <div class="hero-image reveal delay-4">
+                    <div class="img-wrapper">
+                        <img src="2.jpeg" alt="Абжапарова Тансулуу" id="profile-img">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Introduction Section -->
+        <section id="introduction" class="introduction">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Киришүү</h2>
+                    <div class="underline"></div>
+                    <p class="subtitle">Өндүрүштүк практиканын максаты жана актуалдуулугу</p>
+                </div>
+                <div class="intro-content reveal">
+                    <div class="intro-text">
+                        <p>Өндүрүштүк практика — бул студенттердин теориялык билимдерин практика жүзүндө бекемдөөгө багытталган маанилүү этап болуп эсептелет. Бул практика учурунда студент өзүнүн кесиптик көндүмдөрүн өнүктүрүп, реалдуу иш чөйрөсү менен таанышууга мүмкүнчүлүк алат.</p>
+                        <p>Практика өтөө мезгилинде <strong>“Aer Travel”</strong> авиакассасында иштеп, мекеменин ишмердүүлүгү, авиация тармагындагы маалыматтык технологиялар жана заманбап автоматташтырылган системалар менен жакындан тааныштым. Ошондой эле авиабилеттерди сатуу системаларын, жүргүнчүлөрдү каттоо программаларын, тармактык инфраструктураны колдоо жана багажды көзөмөлдөө системаларын изилдөө боюнча практикалык иштерди аткардым.</p>
+                        <p>Практиканын негизги максаты — теориялык алган билимдерди өндүрүш шартында колдонуу, кесиптик тажрыйба топтоо жана келечектеги адис катары даярдыкты жогорулатуу болуп саналат. Азыркы учурда авиация тармагында маалыматтык технологиялар жана автоматташтырылган системалар абдан кеңири колдонулуп, өнүгүү жолунда баратат.</p>
+                    </div>
+                    <div class="intro-image-container">
+                        <img src="airplane_sky.png" alt="Авиациялык маалыматтык системалар" class="intro-img">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Organization Section -->
+        <section id="organization" class="organization">
+            <div class="container">
+                <div class="section-title">
+                    <h2>"Aer Travel" Авиакассасы</h2>
+                    <div class="underline"></div>
+                    <p class="subtitle">Практика өтөгөн мекеменин негизги профили жана авиациялык багыты</p>
+                </div>
+                
+                <div class="org-desc reveal">
+                    <p>Өндүрүштүк практика мезгилинде Ош шаарынын А.Масалиева 28 дарегинде жайгашкан <strong>“Aer Travel” авиакассасында</strong> иштеп, авиация тармагындагы заманбап маалыматтык технологиялар, брондоо платформалары жана кардарларды тейлөө системалары менен терең тааныштым.</p>
+                    <p>Практика учурунда мага авиабилеттерди брондоо жана сатуу системаларын (GDS), туристтик тур-пакеттерди түзүү, авиакомпаниялардын сайттарына техникалык талдоо жүргүзүү, кардарларды кабыл алуу жана багажды каттоо эрежелери боюнча тажрыйбалуу адистер түшүндүрүп, өз алдынча иштөөгө шарт түзүп беришти.</p>
+                </div>
+
+                <div class="org-gallery-grid">
+                    <!-- GDS & Ticket System Card -->
+                    <div class="org-card reveal">
+                        <div class="card-img-holder">
+                            <img src="image4.jpeg" alt="Брондоо системасы">
+                        </div>
+                        <div class="card-body">
+                            <div class="card-icon"><i class="fas fa-headset"></i></div>
+                            <h4>Брондоо жана Эсеп-кысап</h4>
+                            <p>Amadeus жана Sabre дүйнөлүк системалары (GDS) аркылуу билет брондоо, PNR түзүү, билеттерди сатуу эрежелери жана ички операциялык эсептер менен таанышуу.</p>
+                        </div>
+                    </div>
+                    <!-- IT Infrastructure Card -->
+                    <div class="org-card reveal delay-1">
+                        <div class="card-img-holder">
+                            <img src="image14.jpeg" alt="Тармактар жана IT">
+                        </div>
+                        <div class="card-body">
+                            <div class="card-icon"><i class="fas fa-network-wired"></i></div>
+                            <h4>Авиакасса Тармагы</h4>
+                            <p>Кассалык терминалдарды, принтер жана баркод окургучтарды иштетүү, ички тармактын коопсуздугун камсыздоо үчүн тармактарды VLANдар боюнча бөлүү.</p>
+                        </div>
+                    </div>
+                    <!-- Baggage & NVR Card -->
+                    <div class="org-card reveal delay-2">
+                        <div class="card-img-holder">
+                            <img src="image17.jpeg" alt="Багаж жана Коопсуздук">
+                        </div>
+                        <div class="card-body">
+                            <div class="card-icon"><i class="fas fa-plane-arrival"></i></div>
+                            <h4>Жүк жана Логистика</h4>
+                            <p>Жүргүнчүлөрдүн жүктөрүн (кол жүгү, катталган багаж, cargo) каттоонун эл аралык эрежелери, баркод этикеткаларын даярдоо жана RFID издөө технологиясы.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Weeks Summary Section (Airport Departures Flight Board style) -->
+        <section id="weeks" class="weeks">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Аэропорт Учуулар Таблосу</h2>
+                    <div class="underline"></div>
+                    <p class="subtitle">Практикалык жумалардын максаттары жана каттамдары</p>
+                </div>
+                
+                <!-- Airport Departure Board Wrap -->
+                <div class="flight-board reveal">
+                    <div class="board-header">
+                        <div class="board-title"><i class="fas fa-clipboard-list"></i> DEPARTURES / УЧУП ЧЫГУУЛАР</div>
+                        <div class="board-time" id="board-live-time">19:00:00</div>
+                    </div>
+                    
+                    <div class="board-rows-container">
+                        <!-- Header Row -->
+                        <div class="board-row board-row-header">
+                            <div class="col-flight">КАТТАМ</div>
+                            <div class="col-dest">БАГЫТЫ</div>
+                            <div class="col-task">ЖУМУШТУН МАКСАТЫ</div>
+                            <div class="col-gate">ДАРБАЗА</div>
+                            <div class="col-status">АБАЛЫ</div>
+                        </div>
+                        
+                        <!-- Row 1 -->
+                        <div class="board-row">
+                            <div class="col-flight font-mono">W1-GDS</div>
+                            <div class="col-dest">GDS & BOOKING</div>
+                            <div class="col-task">Amadeus/Sabre системалары, эсеп-кысап иштери, веб-сайттарга Google Analytics аркылуу анализ, авиакомпаниялар тууралуу маалымат.</div>
+                            <div class="col-gate font-mono">G-01</div>
+                            <div class="col-status"><span class="status-badge status-arrived">АРЫШТАДЫ</span></div>
+                        </div>
+                        
+                        <!-- Row 2 -->
+                        <div class="board-row">
+                            <div class="col-flight font-mono">W2-TOUR</div>
+                            <div class="col-dest">DUBAI & EGYPT</div>
+                            <div class="col-task">Дубай, Египет, Вьетнам багыттарына тур куруу, Travelata жана Level.Travel сайттары аркылуу салыштыруу, кардарларга турларды сунуштоо.</div>
+                            <div class="col-gate font-mono">G-02</div>
+                            <div class="col-status"><span class="status-badge status-arrived">АРЫШТАДЫ</span></div>
+                        </div>
+                        
+                        <!-- Row 3 -->
+                        <div class="board-row">
+                            <div class="col-flight font-mono">W3-SALE</div>
+                            <div class="col-dest">IT & SALES</div>
+                            <div class="col-task">Онлайн-брондоо платформалары, авиакассанын IT-системалары (терминалдар, принтерлер, сканерлер, VLAN), авиабилеттерди сатуу жана тарифтер (e-ticket, PNR, EMD, SSR), төлөмдөр жана отчетту жыйынтыктоо.</div>
+                            <div class="col-gate font-mono">G-03</div>
+                            <div class="col-status"><span class="status-badge status-boarding">АЯКТАДЫ</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Interactive Timeline/Diary Section -->
+        <section id="diary" class="diary">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Практикалык Күндөлүк</h2>
+                    <div class="underline"></div>
+                    <p class="subtitle">Ар бир жумушчу күн боюнча аткарылган реалдуу тапшырмалар</p>
+                </div>
+                
+                <!-- Filters for Timeline -->
+                <div class="timeline-filters">
+                    <button class="filter-btn active" onclick="filterTimeline('all')"><i class="fas fa-list"></i> Бардык күндөр</button>
+                    <button class="filter-btn" onclick="filterTimeline('week-1')">1-жума: GDS & Брондоо</button>
+                    <button class="filter-btn" onclick="filterTimeline('week-2')">2-жума: Турларды уюштуруу</button>
+                    <button class="filter-btn" onclick="filterTimeline('week-3')">3-жума: Тармак & Сатуу</button>
+                </div>
+
+                <!-- Timeline Container -->
+                <div class="timeline">
+                    
+                    <!-- WEEK 1 DAYS -->
+                    <div class="timeline-item week-1 reveal">
+                        <div class="timeline-dot"><i class="fas fa-plane-takeoff"></i></div>
+                        <div class="timeline-date"><i class="fas fa-clock"></i> 20.04.2026</div>
+                        <div class="timeline-content">
+                            <h3>Танышуу жана пландаштыруу</h3>
+                            <p>Практиканын биринчи күнү мекеменин жетекчиси Жолдошов Т. жана окуу жайдагы жетекчилер тарабынан коопсуздук эрежелери боюнча инструктаж алдым. "Aer Travel" авиакассасынын ишмердүүлүгү, структурасы, кызматтык графиги жана алдыдагы максаттар менен тааныштым.</p>
+                            <div class="timeline-images">
+                                <img src="image2.jpeg" alt="Иш планы жана графиги" class="timeline-img">
+                            </div>
+                            <div class="timeline-tags">
+                                <span>Инструктаж</span><span>Aer Travel</span><span>Иш планы</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item week-1 reveal">
+                        <div class="timeline-dot"><i class="fas fa-plane-takeoff"></i></div>
+                        <div class="timeline-date"><i class="fas fa-clock"></i> 21.04.2026</div>
+                        <div class="timeline-content">
+                            <h3>Эсеп кысап боюнча түшүндүрмөлөр</h3>
+                            <p>Авиакассанын ички бухгалтериялык жана операциялык эсептерин жүргүзүү боюнча иштер менен тааныштым. Финансылык транзакцияларды, комиссиялык гонорарларды жана кассалык отчеттуулукту даярдоону мекемедеги тажрыйбалуу эжелер мага үйрөтүп башташты.</p>
+                            <div class="timeline-images">
+                                <img src="image3.jpeg" alt="Бухгалтериялык эсеп" class="timeline-img">
+                            </div>
+                            <div class="timeline-tags">
+                                <span>Бухгалтерия</span><span>Каржы эсеби</span><span>Операциялар</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item week-1 reveal">
+                        <div class="timeline-dot"><i class="fas fa-plane-takeoff"></i></div>
+                        <div class="timeline-date"><i class="fas fa-clock"></i> 22.04.2026</div>
+                        <div class="timeline-content">
+                            <h3>Брондоо системалары менен таанышуу</h3>
+                            <p>Авиабилеттерди брондоонун негизи болгон дүйнөлүк GDS платформалары менен деталдуу иштедим. Amadeus жана Sabre системаларынын командалык интерфейси, PNR (Passenger Name Record) түзүү, тарифтерди текшерүү, e-ticket билеттерди басып чыгаруу жана IATA стандарттарын үйрөндүм.</p>
+                            <div class="timeline-images">
+                                <img src="image4.jpeg" alt="Sabre GDS брондоо системасы" class="timeline-img">
+                                <img src="image5.jpeg" alt="GDS билеттерди издөө" class="timeline-img">
+                            </div>
+                            <div class="timeline-tags">
+                                <span>GDS</span><span>Amadeus</span><span>Sabre</span><span>PNR</span><span>IATA</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item week-1 reveal">
+                        <div class="timeline-dot"><i class="fas fa-plane-takeoff"></i></div>
+                        <div class="timeline-date"><i class="fas fa-clock"></i> 23.04.2026</div>
+                        <div class="timeline-content">
+                            <h3>Сайттарга анализ жүргүзүү</h3>
+                            <p>Авиакомпаниялардын расмий сайттарына жана билет брондоо онлайн платформаларына техникалык, маркетингдик талдоо (анализ) жүргүздүм. Google Analytics куралдарын өздөштүрүп, электрондук сооданы оптималдаштырууну карап чыктык.</p>
+                            <div class="timeline-images">
+                                <img src="image6.jpeg" alt="Сайттарга анализ жана көрсөткүчтөр" class="timeline-img">
+                            </div>
+                            <div class="timeline-tags">
+                                <span>Веб-анализ</span><span>Google Analytics</span><span>SEO оптималдаштыруу</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item week-1 reveal">
+                        <div class="timeline-dot"><i class="fas fa-plane-takeoff"></i></div>
+                        <div class="timeline-date"><i class="fas fa-clock"></i> 24.04.2026</div>
+                        <div class="timeline-content">
+                            <h3>Авиакомпаниялар жөнүндө маалымат</h3>
+                            <p>Туризм жана авиацияда алдыңкы орундарды ээлеген дүйнөлүк авиакомпаниялардын иш-принциби менен тааныштым. Кардарларга транзиттик (пересадка) каттамдарды сабаттуу уюштуруп берүү үчүн кайсы эл аралык аэропорт хабдары эң коопсуз жана ыңгайлуу экенин изилдедим.</p>
+                            <div class="timeline-images">
+                                <img src="image7.jpeg" alt="Авиакомпаниялар жана маршруттар" class="timeline-img">
+                                <img src="image8.png" alt="Рейстердин статистикасы" class="timeline-img">
+                            </div>
+                            <div class="timeline-tags">
+                                <span>Авиакомпаниялар</span><span>Аэропорт хабдары</span><span>Транзит куруу</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- WEEK 2 DAYS -->
+                    <div class="timeline-item week-2 reveal">
+                        <div class="timeline-dot"><i class="fas fa-plane-takeoff"></i></div>
+                        <div class="timeline-date"><i class="fas fa-clock"></i> 27.04.2026</div>
+                        <div class="timeline-content">
+                            <h3>Турлар жөнүндө маалымат</h3>
+                            <p>Туризмдин эң чоң багыттарынан болгон Дубайга (БАЭ) популярдуу турларды түзүүнү, бааларын туура сунуштоону үйрөндүм. Кардарларга жөн гана билет эмес, виза ачуу жана даяр тур пакеттерди камсыз кылуу көндүмдөрүн өздөштүрдүм.</p>
+                            <div class="timeline-images">
+                                <img src="image9.jpeg" alt="Дубай турларын издөө" class="timeline-img">
+                            </div>
+                            <div class="timeline-tags">
+                                <span>Дубай туру</span><span>Виза ачуу</span><span>Тур пакет</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item week-2 reveal">
+                        <div class="timeline-dot"><i class="fas fa-plane-takeoff"></i></div>
+                        <div class="timeline-date"><i class="fas fa-clock"></i> 28.04.2026</div>
+                        <div class="timeline-content">
+                            <h3>Эл аралык туристтик багыттар</h3>
+                            <p>Чоң суроо-талапка ээ болгон эки туристтик багыт — Египет жана Вьетнам боюнча даяр пакеттерди анализдөөнү үйрөндүм. Ар кандай авиакаттамдарды бириктирип, эң ыңгайлуу убакытты тандап кардарларга кесипкөй кеңеш бердик.</p>
+                            <div class="timeline-images">
+                                <img src="image10.jpeg" alt="Египет жана Вьетнам турлары" class="timeline-img">
+                            </div>
+                            <div class="timeline-tags">
+                                <span>Египет</span><span>Вьетнам</span><span>Тур айкалыштыруу</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item week-2 reveal">
+                        <div class="timeline-dot"><i class="fas fa-plane-takeoff"></i></div>
+                        <div class="timeline-date"><i class="fas fa-clock"></i> 29.04.2026</div>
+                        <div class="timeline-content">
+                            <h3>Тур алуучу сайттар</h3>
+                            <p>Бааларды издөө жана турларды онлайн сатып алуу үчүн колдонулган заманбап профессионалдык сайттар менен иштедим: Travelata.ru, Level.Travel, Onlinet. Ишенимдүү жана арзан тур пакеттерди табууда бул сайттар негизги курал болуп саналат.</p>
+                            <div class="timeline-images">
+                                <img src="image11.jpeg" alt="Travelata издөө системасы" class="timeline-img">
+                                <img src="image12.png" alt="Level.Travel платформасы" class="timeline-img">
+                            </div>
+                            <div class="timeline-tags">
+                                <span>Travelata</span><span>Level.Travel</span><span>Издөө платформасы</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item week-2 reveal">
+                        <div class="timeline-dot"><i class="fas fa-plane-takeoff"></i></div>
+                        <div class="timeline-date"><i class="fas fa-clock"></i> 30.04.2026</div>
+                        <div class="timeline-content">
+                            <h3>Кардарларга турларды сунуштоо</h3>
+                            <p>Агенттикке келген кардарлар менен түз байланышып, алардын каалоолорун аныктоону үйрөндүм. Туроператорлордун системаларын колдонуу менен кардарлардын суранычына жараша жекече (индивидуалдык) Дубай, Египет, Турция турларын эсептеп сунуштадым.</p>
+                            <div class="timeline-images">
+                                <img src="image13.jpeg" alt="Турларды эсептөө жана сунуштоо" class="timeline-img">
+                            </div>
+                            <div class="timeline-tags">
+                                <span>Клиент сервис</span><span>Түз сүйлөшүү</span><span>Тур эсептөө</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item week-3 reveal">
+                        <div class="timeline-dot"><i class="fas fa-plane-takeoff"></i></div>
+                        <div class="timeline-date"><i class="fas fa-clock"></i> 11.05.2026</div>
+                        <div class="timeline-content">
+                            <h3>Онлайн-брондоо платформалары</h3>
+                            <p>Бул күнү онлайн-брондоо платформалары менен иштедик. Авиакассанын веб-сайты аркылуу билеттерди сатуу, мобилдик тиркемелерди колдонуу жана API аркылуу тышкы агрегаторлор менен иштерин жүргүздүк. Сайттын администратордук панелине кирип, рейстердин маалыматтарын жаңыртуу, тарифтерди өзгөртүү жана акцияларды жарыялоо үйрөндүм. Билеттерди брондодон тартып, кардарларды каттоого чейинки толук циклди өз алдынча аткара алдым.</p>
+                            <div class="timeline-tags">
+                                <span>Онлайн-брондоо</span><span>API интеграция</span><span>Админ панель</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item week-3 reveal">
+                        <div class="timeline-dot"><i class="fas fa-plane-takeoff"></i></div>
+                        <div class="timeline-date"><i class="fas fa-clock"></i> 12.05.2026</div>
+                        <div class="timeline-content">
+                            <h3>Авиакассанын системалары</h3>
+                            <p>Үчүнчү жумада авиакассанын тармактык иштерине кириштик. Авиакассанын IT-системаларынын ар кандай түрлөрү менен тааныштым: кассалык терминалдар, принтерлер, сканерлер, баркод окуугучтар. Тармактык байланыштын негиздерин кайталап, авиакассанын ички тармагы VLAN боюнча бөлүнгөндүгүн үйрөндүм: кассалык тармак, администрациялык тармак, коноктор үчүн Wi-Fi.</p>
+                            <div class="timeline-images">
+                                <img src="image14.jpeg" alt="Авиакассанын IT жабдыктары жана VLAN" class="timeline-img">
+                            </div>
+                            <div class="timeline-tags">
+                                <span>IT-системалар</span><span>Кассалык терминал</span><span>VLAN бөлүү</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item week-3 reveal">
+                        <div class="timeline-dot"><i class="fas fa-plane-takeoff"></i></div>
+                        <div class="timeline-date"><i class="fas fa-clock"></i> 13.05.2026</div>
+                        <div class="timeline-content">
+                            <h3>Авиабилеттерди сатуу системаларына киришүү</h3>
+                            <p>Авиабилеттерди сатуу боюнча иштерге өттүк. Максат - кардарларга ыңгайлуу жана тез кызмат көрсөтүү, туура тарифтерди тандоо жана электрондук документ айланышын камсыз кылуу. Авиабилеттердин негизги түрлөрү менен тааныштым: эконом класс, бизнес класс, биринчи класс, ошондой эле арзандатуу жана акциялык тарифтер. Электрондук билеттердин (e-ticket) түзүлүшү менен тааныштым: EMD (Electronic Miscellaneous Document), E-ticket номери, PNR коддору, SSR (Special Service Request) коддору. Ар бир түзүлүштүн өзгөчөлүктөрүн жана ылайыкташтыруусун үйрөндүм. Ошондой эле кайтаруу, алмаштыруу жана жокко чыгаруу эрежелерин үйрөндүм.</p>
+                            <div class="timeline-images">
+                                <img src="image15.jpeg" alt="Авиабилеттерди сатуу тутумуна киришүү" class="timeline-img">
+                                <img src="image16.png" alt="Билеттердин шарттары" class="timeline-img">
+                            </div>
+                            <div class="timeline-tags">
+                                <span>Сатуу тутуму</span><span>Тарифтер</span><span>e-ticket</span><span>PNR</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item week-3 reveal">
+                        <div class="timeline-dot"><i class="fas fa-plane-takeoff"></i></div>
+                        <div class="timeline-date"><i class="fas fa-clock"></i> 14.05.2026</div>
+                        <div class="timeline-content">
+                            <h3>Авиабилеттерди сатуу системасы</h3>
+                            <p>Авиабилеттерди сатуу системасын иштетүү боюнча негизги иштер ийгиликтүү аяктады. Онлайн-брондодон тартып, төлөмдү кабыл алуу жана отчетторду даярдоого чейинки жумуштар толук аткарылды. Сатуулардын сапаты канааттандырарлык, кардарларга кызмат көрсөтүү боюнча негизги талаптар аткарылды. Кайсы бир операцияларда ката болсо, документтерди кайра жөнгө салынды.</p>
+                            <div class="timeline-images">
+                                <img src="image17.jpeg" alt="Билет сатуу тутуму" class="timeline-img">
+                            </div>
+                            <div class="timeline-tags">
+                                <span>Операциялар</span><span>Каталарды оңдоо</span><span>Сатуу сапаты</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item week-3 reveal">
+                        <div class="timeline-dot"><i class="fas fa-plane-takeoff"></i></div>
+                        <div class="timeline-date"><i class="fas fa-clock"></i> 15.05.2026</div>
+                        <div class="timeline-content">
+                            <h3>Практиканын акыркы күнү</h3>
+                            <p>Бир айлык өндүрүштүк практиканын акыркы күнү катары өткөн мезгил ичинде аткарылган бардык иштердин жыйынтыгы чыгарылды. Практика учурунда күн сайын аткарылган иштердин мазмунун жыйынтыктап, отчетту акыркы формасына келтирдим. Практика өткөн мекеменин жетекчиси менен жолугуп, аткарылган иштердин сапаты боюнча талкуу жүргүздүк. Жетекчи тарабынан менин дисциплинам, берилген тапшырмаларды өз убагында жана так аткарганым, кардарлар менен сылык мамиле түзө алганым бааланып, күндөлүккө тийиштүү колдор коюлуп, мүнөздөмө берилди жана мөөр басылды.</p>
+                            <div class="timeline-tags">
+                                <span>Жыйынтыктоо</span><span>Кол коюу</span><span>Мөөр басуу</span><span>Ийгиликтүү аяктоо</span>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Conclusion Section -->
+        <section id="conclusion" class="conclusion">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Корутунду</h2>
+                    <div class="underline"></div>
+                </div>
+                <div class="conclusion-box reveal">
+                    <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+                    <p class="conclusion-text">
+                        "Бул практиканын башка окуу жайдагы лабораториялык иштерден башкы айырмачылыгы — биздин алгачкы жолу чыныгы өндүрүш мекемесине чыгып, кардарлар менен түз иштешибиз болду. Өндүрүштө талап абдан күчтүү экенин, окуу жайдагы агай-эжекелерибиздей дайыма жумшак мамиле кылбасын практика учурунда ачык сездим."
+                    </p>
+                    <p class="conclusion-text">
+                        "Келечекте суроо-талапка ээ, тажрыйбалуу веб-технолог жана адис болуп чыгуу үчүн ар бир студент өз алдынча тынымсыз иштеп, теориялык билимдерин практикалык көндүмдөр менен бекемдөөсү зарыл экенин түшүндүм. Бул практика мага келечектеги кесибиме терең багыт жана чоң шык берди."
+                    </p>
+                    <div class="author-info">
+                        <strong>Абжапарова Тансулуу</strong>
+                        <span>КМИГД кафедрасынын студенти</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Байланышуу маалыматтары</h2>
+                    <div class="underline"></div>
+                    <p class="subtitle">Байланыш жана суроолор үчүн билдирүү калтырыңыз</p>
+                </div>
+                <div class="contact-wrapper">
+                    <div class="contact-info reveal">
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h4>Электрондук почта</h4>
+                                <a href="mailto:tansuluu@example.com" class="contact-btn">tansuluu@example.com</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <h4>Телефон номери</h4>
+                                <a href="tel:0508021979" class="contact-btn">0508021979</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="uni-logo-wrapper">
+                                <img src="image1.png" alt="ОшМУ" class="uni-logo">
+                            </div>
+                            <div>
+                                <h4>Окуу жайы</h4>
+                                <p style="color: var(--text-muted); margin-top: 0.5rem; font-size: 0.95rem;">Ош мамлекеттик университети (ОшМУ), МФТИТИ, КМИГД кафедрасы</p>
+                            </div>
+                        </div>
+                        <div class="social-links">
+                            <a href="#" target="_blank"><i class="fab fa-instagram"></i></a>
+                            <a href="#" target="_blank"><i class="fab fa-telegram"></i></a>
+                            <a href="#" target="_blank"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                    
+                    <form class="contact-form reveal delay-2">
+                        <div class="form-group">
+                            <input type="text" placeholder="Атыңыз" required id="form-name">
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Электрондук почтаңыз" required id="form-email">
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="Сиздин билдирүүңүз" rows="5" required id="form-message"></textarea>
+                        </div>
+                        <!-- Animated Plane inside the submit button -->
+                        <button type="submit" class="btn btn-primary submit-btn-flight">
+                            Билдирүүнү жөнөтүү <i class="fas fa-paper-plane btn-plane-fly"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Абжапарова Тансулуу | "Aer Travel" Өндүрүштүк практикалык отчеттук веб-сайт. ОшМУ.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
